@@ -1,0 +1,8 @@
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.lscache
+.vs/
+.idea/
